@@ -1,0 +1,269 @@
+body {
+    background:
+        radial-gradient(circle at top left, rgba(255, 198, 91, 0.35), transparent 30%),
+        linear-gradient(135deg, #f6f1e8 0%, #fffdf8 52%, #edf3f8 100%);
+    color: #1f2933;
+}
+
+main > .container {
+    padding: 96px 16px 32px;
+}
+
+#footer {
+    border-top: 1px solid rgba(31, 41, 51, 0.08);
+    background: rgba(255, 255, 255, 0.72) !important;
+    backdrop-filter: blur(14px);
+}
+
+.app-navbar {
+    background: rgba(20, 32, 45, 0.92);
+    backdrop-filter: blur(14px);
+    box-shadow: 0 10px 30px rgba(15, 23, 42, 0.16);
+}
+
+.navbar-brand {
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+}
+
+.hero-block {
+    padding: 48px 0 36px;
+}
+
+.hero-eyebrow {
+    display: inline-flex;
+    margin-bottom: 1rem;
+    padding: 0.4rem 0.75rem;
+    border-radius: 999px;
+    background: rgba(20, 32, 45, 0.08);
+    font-size: 0.82rem;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+}
+
+.hero-title {
+    max-width: 11ch;
+    margin-bottom: 1rem;
+    font-size: clamp(2.4rem, 4vw, 4.7rem);
+    font-weight: 800;
+    line-height: 0.95;
+}
+
+.hero-text {
+    max-width: 42rem;
+    margin-bottom: 2rem;
+    font-size: 1.05rem;
+    line-height: 1.7;
+    color: #52606d;
+}
+
+.shortener-form {
+    max-width: 52rem;
+}
+
+.shortener-input-group {
+    padding: 0.45rem;
+    border: 1px solid rgba(31, 41, 51, 0.09);
+    border-radius: 1.5rem;
+    background: rgba(255, 255, 255, 0.86);
+    box-shadow: 0 20px 40px rgba(15, 23, 42, 0.08);
+}
+
+.shortener-input-group .form-control {
+    border: 0;
+    border-radius: 1.15rem !important;
+    background: transparent;
+    box-shadow: none;
+    padding-left: 1.1rem;
+}
+
+.shortener-input-group .form-control:focus {
+    box-shadow: none;
+}
+
+.btn-accent {
+    min-width: 96px;
+    border: 0;
+    border-radius: 1.15rem;
+    background: linear-gradient(135deg, #ff8f3d 0%, #ff5f45 100%);
+    color: #fff;
+    font-weight: 700;
+}
+
+.btn-accent:hover,
+.btn-accent:focus {
+    color: #fff;
+    background: linear-gradient(135deg, #ff7d21 0%, #f64d30 100%);
+}
+
+.result-card,
+.feature-panel {
+    border: 1px solid rgba(31, 41, 51, 0.08);
+    border-radius: 1.75rem;
+    background: rgba(255, 255, 255, 0.82);
+    box-shadow: 0 24px 54px rgba(15, 23, 42, 0.1);
+    backdrop-filter: blur(10px);
+}
+
+.result-card {
+    padding: 1.5rem;
+}
+
+.result-label {
+    margin-bottom: 0.5rem;
+    font-size: 0.82rem;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: #7b8794;
+}
+
+.result-link {
+    overflow-wrap: anywhere;
+    font-size: 1.35rem;
+    font-weight: 700;
+    color: #102a43;
+    text-decoration: none;
+}
+
+.result-link:hover {
+    color: #d6452f;
+}
+
+.result-meta {
+    display: grid;
+    gap: 0.5rem;
+    color: #52606d;
+}
+
+.qr-shell {
+    padding: 1rem;
+    border-radius: 1.35rem;
+    background: linear-gradient(180deg, #ffffff 0%, #f3f5f7 100%);
+}
+
+.feature-panel {
+    display: grid;
+    gap: 1rem;
+    padding: 1.5rem;
+}
+
+.feature-item {
+    padding: 1.1rem 1.15rem;
+    border-radius: 1.25rem;
+    background: #fff;
+}
+
+.feature-item p {
+    margin: 0.5rem 0 0;
+    color: #52606d;
+    line-height: 1.6;
+}
+
+.feature-index {
+    font-size: 0.82rem;
+    font-weight: 800;
+    letter-spacing: 0.08em;
+    color: #d6452f;
+}
+
+.not-set {
+    color: #c55;
+    font-style: italic;
+}
+
+/* add sorting icons to gridview sort links */
+a.asc:after, a.desc:after {
+    content: '';
+    left: 3px;
+    display: inline-block;
+    width: 0;
+    height: 0;
+    border: solid 5px transparent;
+    margin: 4px 4px 2px 4px;
+    background: transparent;
+}
+
+a.asc:after {
+    border-bottom: solid 7px #212529;
+    border-top-width: 0;
+}
+
+a.desc:after {
+    border-top: solid 7px #212529;
+    border-bottom-width: 0;
+}
+
+.grid-view th {
+    white-space: nowrap;
+}
+
+.hint-block {
+    display: block;
+    margin-top: 5px;
+    color: #999;
+}
+
+.error-summary {
+    color: #a94442;
+    background: #fdf7f7;
+    border-left: 3px solid #eed3d7;
+    padding: 10px 20px;
+    margin: 0 0 15px 0;
+}
+
+/* align the logout "link" (button in form) of the navbar */
+.nav li > form > button.logout {
+    padding-top: 7px;
+    color: rgba(255, 255, 255, 0.5);
+}
+
+@media(max-width:767px) {
+    .nav li > form > button.logout {
+        display:block;
+        text-align: left;
+        width: 100%;
+        padding: 10px 0;
+    }
+}
+
+.nav > li > form > button.logout:focus,
+.nav > li > form > button.logout:hover {
+    text-decoration: none;
+    color: rgba(255, 255, 255, 0.75);
+}
+
+.nav > li > form > button.logout:focus {
+    outline: none;
+}
+
+.form-group {
+    margin-bottom: 1rem;
+}
+
+@media (max-width: 767px) {
+    main > .container {
+        padding-top: 88px;
+    }
+
+    .hero-block {
+        padding-top: 24px;
+    }
+
+    .hero-title {
+        max-width: none;
+    }
+
+    .shortener-input-group {
+        gap: 0.5rem;
+        border-radius: 1.25rem;
+    }
+
+    .shortener-input-group .form-control,
+    .btn-accent {
+        width: 100%;
+        border-radius: 1rem !important;
+    }
+}

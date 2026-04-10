@@ -1,0 +1,40 @@
+services:
+  app:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: checkurl-app
+    depends_on:
+      db:
+        condition: service_healthy
+    environment:
+      DB_HOST: db
+      DB_PORT: 3306
+      DB_NAME: checkurl
+      DB_USERNAME: checkurl
+      DB_PASSWORD: checkurl
+    ports:
+      - '8080:80'
+    volumes:
+      - ./:/var/www/html
+
+  db:
+    image: mysql:8.4
+    container_name: checkurl-db
+    environment:
+      MYSQL_DATABASE: checkurl
+      MYSQL_USER: checkurl
+      MYSQL_PASSWORD: checkurl
+      MYSQL_ROOT_PASSWORD: root
+    healthcheck:
+      test: ['CMD', 'mysqladmin', 'ping', '-h', '127.0.0.1', '-proot']
+      interval: 5s
+      timeout: 5s
+      retries: 20
+    ports:
+      - '33060:3306'
+    volumes:
+      - mysql_data:/var/lib/mysql
+
+volumes:
+  mysql_data:
